@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+form {
+  max-width: 300px;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  
+}
+input, button {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+button {
+  background-color: #c2c2d6a9;
+  color: rgba(31, 13, 227, 0.844);
+  border: none;
+  cursor: pointer;
+}
